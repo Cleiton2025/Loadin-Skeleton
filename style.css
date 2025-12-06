@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #fff;
+}
+
+.container{
+    max-width: 600px;
+    margin: 0 auto;
+
+}
+
+h1{
+    text-align: center;
+    font-size: 3.7rem;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #00d9ff, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle{
+    text-align: center;
+    color: #888;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.load-btn{
+    display: block;
+    margin: 0 auto 40px;
+    padding: 14px 40px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(90deg, #00d9ff, #a855f7);
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.load-btn:hover{
+    opacity: 0.9;
+    transform: translateY(-3px);
+}
+
+.load-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.load-text{
+    text-align: center;
+    font-size: 1.5rem;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.hidden{
+display: none;
+}
+
+@keyframes fadeIn {
+  from{
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card{
+    background: #1e2746;
+    border-radius: 20px;
+    display: flex;
+    gap: 15px;
+    animation: fadeIn 1s ease;
+}
+
+.card img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #3984e6;
+}
+
+.content{
+    flex: 1;
+}
+
+.content h3{
+    color: #b0b0b0;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+
+.skeleton {
+    background: linear-gradient(90deg, #2a3353 25%, #3b456a 50%, #2a3353 75%);
+    background-size: 200% 100%;
+    animation: loading 1.2s linear infinite;
+    border-radius: 8px;
+    display: block;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+
+.skeleton-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 0;
+    flex: 1;
+}
+
+
+.skeleton-card {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+
+.skeleton-title {
+    height: 18px;
+    width: 60%;
+}
+
+
+.skeleton-text {
+    height: 12px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.skeleton-text.short {
+    width: 70%;
+} 
+
+
